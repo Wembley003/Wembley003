@@ -1,0 +1,39 @@
+# Wembley Emmanuel Ibarra Tepato
+
+**Credit Risk & Data Analyst — Balance Risk Specialist, Bancomext (Mexico City)**
+
+I turn credit portfolios into decisions a committee can defend: expected loss, delinquency migration, fraud rules, and dashboards that show where the risk is concentrated — with the numbers reproducible, not asserted.
+
+**Proof, not promises:** the same 24-loan portfolio is measured four different ways across my projects, and the numbers agree every time — **EAD $17,955,000 · Expected Loss $358,595 · weighted PD 4.3% · delinquency 31.3%**. My credit-risk dashboard is live, my Monte Carlo pricer reproduces Black-Scholes (call 10.4565 vs 10.4506), and my SPY backtester runs on 20 years of real market data.
+
+## Featured work
+
+| Project | What it proves | Stack |
+|---|---|---|
+| [Credit Risk Portfolio Dashboard](https://github.com/Wembley003/credit-risk-portfolio-dashboard) — [live site](https://wembley003.github.io/credit-risk-portfolio-dashboard/) | A credit portfolio you can explore: EL = PD × LGD × EAD by segment, Markov roll rates, IFRS 9 stages, EAD $5,372,000,413 MXN | TypeScript, React, Node/Express, Vitest |
+| [spark-credit-risk-etl](https://github.com/Wembley003/spark-credit-risk-etl) | Bronze → Silver → Gold ETL with a validation gate; Spark and pandas twins agree to the cent | PySpark, Python, Parquet |
+| [credit-risk-agent-adk](https://github.com/Wembley003/credit-risk-agent-adk) | An AI agent that answers portfolio questions in Spanish — the numbers come from Python tools, never from the model | Google ADK, Gemini, Python |
+| [azure-data-lake-credit-risk](https://github.com/Wembley003/azure-data-lake-credit-risk) | The same pipeline on ADLS Gen2, tested without a subscription | Azure, Python |
+| [quant-monte-carlo-pricer](https://github.com/Wembley003/quant-monte-carlo-pricer) | Option pricing from scratch, validated against Black-Scholes, Greeks and implied volatility | Python, NumPy, SciPy |
+| [quant-signal-backtester](https://github.com/Wembley003/quant-signal-backtester) | 50/200 signal on 20 years of real SPY data, with costs, slippage and walk-forward validation | Python, pandas |
+
+## Day job & background
+
+- **Balance Risk Specialist (eventual), Bancomext** — since October 2026. Balance-sheet and credit risk: the same work I publish here.
+- **BSc Physics, UAM Iztapalapa** (8.9/10, 2024) · **MSc Physics, UAM** (candidate, 100% of credits) · **BSc Mathematics, UNAM** (in progress) · **Financial Engineering Specialization, UNAM–PUEI** (from February 2027).
+- **Stack:** SQL · Python · PySpark · Azure · Power BI (DAX, star schema) · R · Git/GitHub.
+
+## Consultoría — riesgo de crédito para cajas populares, SOFOMs y fintechs
+
+Hago en Bancomext lo mismo que ofrezco aquí: medir el riesgo de crédito con modelos que se pueden explicar en un comité. No vendo una caja negra: entrego el modelo, el código y el tablero, para que tu equipo lo opere sin depender de mí.
+
+- **Diagnóstico — $25,000–$40,000 MXN:** revisión de la cartera (morosidad, cosechas, concentración), scorecard piloto, tablero Power BI con alertas tempranas, y reporte de 1 página con 5 hallazgos y 5 acciones. Entrega en 2 semanas. Anticipo del 50%.
+- **Proyecto completo — $60,000–$120,000 MXN:** todo lo del diagnóstico, más scorecard calibrado y documentado para comité de crédito, provisión de pérdida esperada (ECL) bajo IFRS 9, pipeline Bronze → Silver → Gold, tablero Power BI en producción, capacitación al equipo y manual de monitoreo mensual. Entrega en 2–4 semanas, con 30 días de acompañamiento. Anticipo del 50%.
+
+Precios en MXN, más IVA. El alcance exacto y el precio final se fijan en una llamada de 30 minutos sin costo.
+
+## Contact
+
+- wembleibarra@gmail.com
+- [linkedin.com/in/wembley-ibarra](https://www.linkedin.com/in/wembley-ibarra)
+- [github.com/Wembley003](https://github.com/Wembley003)
