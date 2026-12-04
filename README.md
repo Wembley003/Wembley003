@@ -4,7 +4,7 @@
 
 I turn credit portfolios into decisions a committee can defend: expected loss, delinquency migration, fraud rules, and dashboards that show where the risk is concentrated — with the numbers reproducible, not asserted.
 
-**Proof, not promises:** the same 24-loan portfolio is measured four different ways across my projects, and the numbers agree every time — **EAD $17,955,000 · Expected Loss $358,595 · weighted PD 4.3% · delinquency 31.3%**. My credit-risk dashboard is live, my Monte Carlo pricer reproduces Black-Scholes (call 10.4565 vs 10.4506), and my SPY backtester runs on 20 years of real market data.
+**Proof, not promises:** the same 24-loan portfolio is measured four different ways across my projects, and the numbers agree every time — **EAD $17,955,000 · Expected Loss $358,595 · weighted PD 4.3% · delinquency 31.3%**. My credit-risk dashboard is live, my Monte Carlo pricer reproduces Black-Scholes (call 10.4565 vs 10.4506), my SPY backtester runs on 20 years of real market data, and my Spring Boot scoring API reproduces the Python scorecard exactly (658/349 on the reference cases), with CI green.
 
 ## Featured work
 
@@ -16,12 +16,13 @@ I turn credit portfolios into decisions a committee can defend: expected loss, d
 | [azure-data-lake-credit-risk](https://github.com/Wembley003/azure-data-lake-credit-risk) | The same pipeline on ADLS Gen2, tested without a subscription | Azure, Python |
 | [quant-monte-carlo-pricer](https://github.com/Wembley003/quant-monte-carlo-pricer) | Option pricing from scratch, validated against Black-Scholes, Greeks and implied volatility | Python, NumPy, SciPy |
 | [quant-signal-backtester](https://github.com/Wembley003/quant-signal-backtester) | 50/200 signal on 20 years of real SPY data, with costs, slippage and walk-forward validation | Python, pandas |
+| [credit-risk-scoring-api-java](https://github.com/Wembley003/credit-risk-scoring-api-java) | The Python scorecard rebuilt as a Spring Boot API: same scores (658/349) on the reference cases, PD and expected loss per request, IFRS 9 stages, 18/18 tests green, CI passing | Java 17, Spring Boot, Maven |
 
 ## Day job & background
 
 - **Balance Risk Specialist (eventual), Bancomext** — since October 2026. Balance-sheet and credit risk: the same work I publish here.
 - **BSc Physics, UAM Iztapalapa** (8.9/10, 2024) · **MSc Physics, UAM** (candidate, 100% of credits) · **BSc Mathematics, UNAM** (in progress) · **Financial Engineering Specialization, UNAM–PUEI** (from February 2027).
-- **Stack:** SQL · Python · PySpark · Azure · Power BI (DAX, star schema) · R · Git/GitHub.
+- **Stack:** SQL · Python · PySpark · Java (Spring Boot) · Azure · Power BI (DAX, star schema) · R · Git/GitHub.
 
 ## Consultoría — riesgo de crédito para cajas populares, SOFOMs y fintechs
 
