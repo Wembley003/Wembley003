@@ -4,7 +4,7 @@
 
 I turn credit portfolios into decisions a committee can defend: expected loss, delinquency migration, fraud rules, and dashboards that show where the risk is concentrated — with the numbers reproducible, not asserted.
 
-**Proof, not promises:** the same 24-loan portfolio is measured four different ways across my projects, and the numbers agree every time — **EAD $17,955,000 · Expected Loss $358,595 · weighted PD 4.3% · delinquency 31.3%**. My credit-risk dashboard is live, my Monte Carlo pricer reproduces Black-Scholes (call 10.4565 vs 10.4506), my SPY backtester runs on 20 years of real market data, and my Spring Boot scoring API reproduces the Python scorecard exactly (658/349 on the reference cases), with CI green.
+**Proof, not promises:** the same 50,000-loan LendingClub portfolio (2007–2018, real public data) is measured across my credit engine, ETL and agent projects, and the numbers agree — **EAD $721,548,750 · Expected Loss $67.7M · weighted PD 20.29% · observed default 19.41%**. My credit-risk dashboard is live, my Monte Carlo pricer reproduces Black-Scholes (call 10.4565 vs 10.4506), my SPY backtester runs on 20 years of real market data, and my Spring Boot scoring API reproduces the Python scorecard exactly (623/315 on the reference cases), with CI green.
 
 ## Featured work
 
