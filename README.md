@@ -16,13 +16,16 @@ I turn credit portfolios into decisions a committee can defend: expected loss, d
 | [azure-data-lake-credit-risk](https://github.com/Wembley003/azure-data-lake-credit-risk) | The same pipeline on ADLS Gen2, tested without a subscription | Azure, Python |
 | [quant-monte-carlo-pricer](https://github.com/Wembley003/quant-monte-carlo-pricer) | Option pricing from scratch, validated against Black-Scholes, Greeks and implied volatility | Python, NumPy, SciPy |
 | [quant-signal-backtester](https://github.com/Wembley003/quant-signal-backtester) | 50/200 signal on 20 years of real SPY data, with costs, slippage and walk-forward validation | Python, pandas |
-| [credit-risk-scoring-api-java](https://github.com/Wembley003/credit-risk-scoring-api-java) | The Python scorecard rebuilt as a Spring Boot API: same scores (658/349) on the reference cases, PD and expected loss per request, IFRS 9 stages, 18/18 tests green, CI passing | Java 17, Spring Boot, Maven |
+| [credit-risk-scoring-api-java](https://github.com/Wembley003/credit-risk-scoring-api-java) | The Python scorecard rebuilt as a Spring Boot API: same scores (623/315) on the reference cases, PD and expected loss per request, IFRS 9 stages, 18/18 tests green, CI passing | Java 17, Spring Boot, Maven |
+| [catman-beverages-lakehouse-powerbi](https://github.com/Wembley003/catman-beverages-lakehouse-powerbi) | Category management on a Databricks medallion lakehouse feeding a 4-page Power BI dashboard: Brand 6 holds 45.39% value share, losing 0.53 pp while the category grows +11.35% | Azure Databricks, Delta Lake, Power BI, Python |
+| [telecom-video-streaming-analytics](https://github.com/Wembley003/telecom-video-streaming-analytics) | 4,038 streaming events across 3,675 households: 98.1% Smart TV, telenovelas drive 46.4% of watch time | Python, SQL, Excel |
+| [inegi-enadid-2018-sociodemographic-analytics](https://github.com/Wembley003/inegi-enadid-2018-sociodemographic-analytics) | INEGI ENADID 2018 microdata verified against official tables: 82.05% postpartum checkup, 92.13% breastfeeding, TGF 2.07 | R, Python, INEGI microdata |
 
 ## Day job & background
 
 - **Balance Risk Specialist (eventual), Bancomext** — since October 2026. Balance-sheet and credit risk: the same work I publish here.
 - **BSc Physics, UAM Iztapalapa** (8.9/10, 2024) · **MSc Physics, UAM** (candidate, 100% of credits) · **BSc Mathematics, UNAM** (in progress) · **Financial Engineering Specialization, UNAM–PUEI** (from February 2027).
-- **Stack:** SQL · Python · PySpark · Java (Spring Boot) · Azure · Power BI (DAX, star schema) · R · Git/GitHub.
+- **Stack:** SQL · Python · PySpark · Java (Spring Boot) · Azure · Databricks · Power BI (DAX, star schema) · R · Git/GitHub.
 
 ## Consultoría — riesgo de crédito para cajas populares, SOFOMs y fintechs
 
